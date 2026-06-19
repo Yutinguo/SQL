@@ -1,0 +1,9 @@
+node_modules/
+.boss-profile/
+boss-output/
+config.json
+*.docx
+*.pdf
+*.jpg
+*.jpeg
+*.png
